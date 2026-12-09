@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ApplicationPackage 
+	SchemaVersion="1.0" 
+	AppVersion="1.0"
+    ProductCode="{5CF84961-51AC-4393-A05C-CA1B12A04355}"
+    Name="Core - Tekenbureau Gent"
+	Author ="Michiel Latruwe"
+	Description = "Core functionaliteit"
+>
+ 
+	<CompanyDetails 
+		Name="Power Distribution Projets - Tekenbureau Gent" 
+		Email="michiel.latruwe@infrabel.be"
+	/>
+ 
+	<RuntimeRequirements 
+		OS="Win64" 
+		Platform="AutoCAD*"
+		SeriesMin="R25.0" 
+		SeriesMax="R25.1" 
+	/>
+
+	<Components>
+	
+
+
+		<ComponentEntry
+		AppName="CadStandard"
+		AppDescription="CadStandard"
+		ModuleName="./Contents/Plugin/CadStandard.dll"
+		/>
+
+		<ComponentEntry
+		AppName="CmdTools"
+		AppDescription="CmdTools"
+		ModuleName="./Contents/Plugin/CmdTools.dll"
+		/>
+	
+
+	
+		<ComponentEntry
+		AppName="CoreNwDo"
+		AppDescription="CoreNwDo"
+		ModuleName="./Contents/Plugin/CoreNwDo.dll"
+		/>
+		
+		<ComponentEntry
+		AppName="PlotPdf"
+		AppDescription="PlotPdf"
+		ModuleName="./Contents/Plugin/PlotPdf.dll"
+		/>
+		
+		<ComponentEntry
+		AppName="ToolPalette"
+		AppDescription="ToolPalette"
+		ModuleName="./Contents/Plugin/ToolPalette.dll"
+		/>
+		
+	</Components>
+
+
+</ApplicationPackage>
